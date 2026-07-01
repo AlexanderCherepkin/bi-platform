@@ -52,7 +52,11 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
 
     const data = await res.json();
     setToken(data.access_token);
-    setUser(getCurrentUser());
+    if (data.role) {
+      setUser({ username, role: data.role });
+    } else {
+      setUser(getCurrentUser());
+    }
     return { ok: true };
   }, []);
 

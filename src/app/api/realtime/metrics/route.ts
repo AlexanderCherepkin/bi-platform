@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { isDemoMode } from "@/lib/demo";
 
 const API_BASE = process.env.API_URL || "http://localhost:8000";
 const API_USER = process.env.API_USER || "admin";
@@ -27,6 +28,30 @@ async function getToken(): Promise<string> {
 
 export async function GET() {
   try {
+    if (isDemoMode()) {
+      const encoder = new TextEncoder();
+      let interval: NodeJS.Timeout | null = null;
+      const stream = new ReadableStream({
+        start(controller) {
+          controller.enqueue(encoder.encode("data: {\"demo\":true}\n\n"));
+          interval = setInterval(() => {
+            controller.enqueue(encoder.encode("data: {\"demo\":true}\n\n"));
+          }, 30_000);
+        },
+        cancel() {
+          if (interval) clearInterval(interval);
+        },
+      });
+      return new Response(stream, {
+        status: 200,
+        headers: {
+          "Content-Type": "text/event-stream",
+          "Cache-Control": "no-cache",
+          Connection: "keep-alive",
+        },
+      });
+    }
+
     const token = await getToken();
     const res = await fetch(`${API_BASE}/realtime/metrics`, {
       headers: {
