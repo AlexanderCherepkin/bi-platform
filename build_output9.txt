@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.7s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/dashboard/waterfall-chart.tsx:15:15
+Type error: Module '"recharts"' has no exported member 'Payload'.
+
+  [90m13 |[0m } [36mfrom[0m [32m"recharts"[0m;
+  [90m14 |[0m [36mimport[0m { formatNumber } [36mfrom[0m [32m"@/lib/utils"[0m;
+[31m[1m>[0m [90m15 |[0m [36mimport[0m [36mtype[0m { [33mPayload[0m } [36mfrom[0m [32m"recharts"[0m;
+  [90m   |[0m               [31m[1m^[0m
+  [90m16 |[0m
+  [90m17 |[0m [36mexport[0m [36minterface[0m [33mWaterfallDataPoint[0m {
+  [90m18 |[0m   label: string;
+Next.js build worker exited with code: 1 and signal: null

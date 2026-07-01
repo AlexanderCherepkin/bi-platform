@@ -1,0 +1,407 @@
+
+> vercel-app@0.1.0 lint
+> eslint
+
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\actions\generated\index.ts
+    9:61   error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   35:173  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   58:359  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+   81:254  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  104:257  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  127:267  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  150:207  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  173:214  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\alerts\page.tsx
+   4:41  warning  'CardTitle' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          @typescript-eslint/no-unused-vars
+  41:19  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-explicit-any
+  49:5   error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\alerts\page.tsx:49:5
+  47 |
+  48 |   useEffect(() => {
+> 49 |     load();
+     |     ^^^^ Avoid calling setState() directly within an effect
+  50 |   }, [filter]);
+  51 |
+  52 |   const ack = async (alertId: number) => {  react-hooks/set-state-in-effect
+  50:6   warning  React Hook useEffect has a missing dependency: 'load'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        react-hooks/exhaustive-deps
+  57:19  error    Unexpected any. Specify a different type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\alerts\[id]\ack\route.ts
+  12:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\alerts\history\route.ts
+  10:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\alerts\rules\route.ts
+  8:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\auth\token\route.ts
+  21:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\db\dimensions\route.ts
+  8:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\db\query\route.ts
+  9:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\db\tables\route.ts
+  8:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\forecast\cashflow\meta\route.ts
+  8:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\forecast\cashflow\route.ts
+  8:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\metrics\budget-vs-actual\route.ts
+  11:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\metrics\kpi\managers\route.ts
+  11:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\metrics\pnl-waterfall\route.ts
+  11:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\metrics\route.ts
+  14:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\metrics\sales-funnel\route.ts
+  11:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\api\realtime\metrics\route.ts
+  55:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\budget-vs-actual\page.tsx
+  83:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\budget-vs-actual\page.tsx:83:5
+  81 |
+  82 |   useEffect(() => {
+> 83 |     loadData();
+     |     ^^^^^^^^ Avoid calling setState() directly within an effect
+  84 |   }, [queryString]);
+  85 |
+  86 |   useEffect(() => {                               react-hooks/set-state-in-effect
+  84:6  warning  React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-hooks/exhaustive-deps
+  95:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\budget-vs-actual\page.tsx:95:5
+  93 |       () => setLive(false)
+  94 |     );
+> 95 |     setLive(true);
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  96 |     return () => stream.close();
+  97 |   }, [queryString]);
+  98 |  react-hooks/set-state-in-effect
+  97:6  warning  React Hook useEffect has a missing dependency: 'loadData'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 react-hooks/exhaustive-deps
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\dashboard\page.tsx
+  78:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\dashboard\page.tsx:78:5
+  76 |
+  77 |   useEffect(() => {
+> 78 |     loadMetrics();
+     |     ^^^^^^^^^^^ Avoid calling setState() directly within an effect
+  79 |   }, [queryString]);
+  80 |
+  81 |   useEffect(() => {                         react-hooks/set-state-in-effect
+  79:6  warning  React Hook useEffect has a missing dependency: 'loadMetrics'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react-hooks/exhaustive-deps
+  90:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\dashboard\page.tsx:90:5
+  88 |       () => setLive(false)
+  89 |     );
+> 90 |     setLive(true);
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  91 |     return () => stream.close();
+  92 |   }, [queryString]);
+  93 |  react-hooks/set-state-in-effect
+  92:6  warning  React Hook useEffect has a missing dependency: 'loadMetrics'. Either include it or remove the dependency array                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       react-hooks/exhaustive-deps
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\data-input\page.tsx
+   6:31  warning  'post_input_transactions' is defined but never used  @typescript-eslint/no-unused-vars
+  79:19  error    Unexpected any. Specify a different type             @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\db-overview\[schema]\[table]\page.tsx
+  13:51  error  Unexpected any. Specify a different type                                                                                                                           @typescript-eslint/no-explicit-any
+  38:9   error  Do not use an `<a>` element to navigate to `/db-overview/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\db-overview\transactions\page.tsx
+  23:51  error  Unexpected any. Specify a different type                                                                                                                           @typescript-eslint/no-explicit-any
+  86:9   error  Do not use an `<a>` element to navigate to `/db-overview/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\managers\page.tsx
+  64:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\managers\page.tsx:64:5
+  62 |
+  63 |   useEffect(() => {
+> 64 |     setLoading(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  65 |     fetch(`/api/metrics/kpi/managers?${queryString}`)
+  66 |       .then((r) => r.json())
+  67 |       .then((data) => {  react-hooks/set-state-in-effect
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\pnl-waterfall\page.tsx
+  53:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\pnl-waterfall\page.tsx:53:5
+  51 |
+  52 |   useEffect(() => {
+> 53 |     setLoading(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  54 |     fetch(`/api/metrics/pnl-waterfall?${queryString}`)
+  55 |       .then((r) => r.json())
+  56 |       .then((data) => {  react-hooks/set-state-in-effect
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\sales-funnel\page.tsx
+  62:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\sales-funnel\page.tsx:62:5
+  60 |
+  61 |   useEffect(() => {
+> 62 |     setLoading(true);
+     |     ^^^^^^^^^^ Avoid calling setState() directly within an effect
+  63 |     fetch(`/api/metrics/sales-funnel?${queryString}`)
+  64 |       .then((r) => r.json())
+  65 |       .then((data) => {  react-hooks/set-state-in-effect
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\app\sql-query\page.tsx
+  11:51  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  28:17  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\auth\auth-provider.tsx
+  13:3  warning  'getToken' is defined but never used                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       @typescript-eslint/no-unused-vars
+  34:5  error    Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\auth\auth-provider.tsx:34:5
+  32 |
+  33 |   useEffect(() => {
+> 34 |     setUser(getCurrentUser());
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  35 |     setIsLoading(false);
+  36 |   }, []);
+  37 |  react-hooks/set-state-in-effect
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\auth\role-gate.tsx
+  45:9  error  Do not use an `<a>` element to navigate to `/`. Use `<Link />` from `next/link` instead. See: https://nextjs.org/docs/messages/no-html-link-for-pages  @next/next/no-html-link-for-pages
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\dashboard\cashflow-chart.tsx
+    5:3   warning  'BarChart' is defined but never used                                                                              @typescript-eslint/no-unused-vars
+  113:6   warning  React Hook useMemo has a missing dependency: 'forecast.length'. Either include it or remove the dependency array  react-hooks/exhaustive-deps
+  117:9   warning  'lastActualIndex' is assigned a value but never used                                                              @typescript-eslint/no-unused-vars
+  121:31  error    Unexpected any. Specify a different type                                                                          @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\dashboard\pnl-chart.tsx
+  37:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\dashboard\waterfall-chart.tsx
+  66:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  66:43  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  66:55  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\data-input\transaction-form.tsx
+  35:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\db-overview\data-table.tsx
+  9:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\layout\sidebar.tsx
+  33:5  error  Error: Calling setState synchronously within an effect can trigger cascading renders
+
+Effects are intended to synchronize state between React and external systems such as manually updating the DOM, state management libraries, or other platform APIs. In general, the body of an effect should do one or both of the following:
+* Update external systems with the latest state from React.
+* Subscribe for updates from some external system, calling setState in a callback function when external state changes.
+
+Calling setState synchronously within an effect body causes cascading renders that can hurt performance, and is not recommended. (https://react.dev/learn/you-might-not-need-an-effect).
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\layout\sidebar.tsx:33:5
+  31 |
+  32 |   useEffect(() => {
+> 33 |     setOpen(false);
+     |     ^^^^^^^ Avoid calling setState() directly within an effect
+  34 |   }, [pathname]);
+  35 |
+  36 |   const visibleNav = nav.filter((item) => user && item.roles.includes(user.role));  react-hooks/set-state-in-effect
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\sql-query\results-panel.tsx
+  7:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\alert-bell.tsx
+  48:5  error  Error: Cannot access variable before it is declared
+
+`fetchUnreadCount` is accessed before it is declared, which prevents the earlier access from updating when this value changes over time.
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\alert-bell.tsx:48:5
+  46 |
+  47 |   useEffect(() => {
+> 48 |     fetchUnreadCount();
+     |     ^^^^^^^^^^^^^^^^ `fetchUnreadCount` accessed before it is declared
+  49 |
+  50 |     const handleEvent = (evt: RealtimeEvent) => {
+  51 |       if (evt.event === "alert") {
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\alert-bell.tsx:64:3
+  62 |   }, []);
+  63 |
+> 64 |   const fetchUnreadCount = async () => {
+     |   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 65 |     try {
+     | ^^^^^^^^^
+> 66 |       const res = await fetch("/api/alerts/history?status=new&limit=100");
+     | ^^^^^^^^^
+> 67 |       if (!res.ok) return;
+     | ^^^^^^^^^
+> 68 |       const data = (await res.json()) as { alert_id: number }[];
+     | ^^^^^^^^^
+> 69 |       setCount(data.length);
+     | ^^^^^^^^^
+> 70 |     } catch {
+     | ^^^^^^^^^
+> 71 |       // ignore
+     | ^^^^^^^^^
+> 72 |     }
+     | ^^^^^^^^^
+> 73 |   };
+     | ^^^^^ `fetchUnreadCount` is declared here
+  74 |
+  75 |   return <AlertBellIcon count={count} />;
+  76 | }  react-hooks/immutability
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\export-buttons.tsx
+  6:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\mobile-table.tsx
+   7:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  10:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  42:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  46:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\table.stories.tsx
+  39:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  45:23  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\table.tsx
+  10:18  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  15:9   error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  16:18  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  28:37  warning  'i' is defined but never used             @typescript-eslint/no-unused-vars
+  29:31  error    Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\lib\api.ts
+  63:41  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\lib\api\generated\actions.ts
+   11:3   warning  'DataInputOut' is defined but never used         @typescript-eslint/no-unused-vars
+   14:3   warning  'ExpenseOut' is defined but never used           @typescript-eslint/no-unused-vars
+   15:3   warning  'HTTPValidationError' is defined but never used  @typescript-eslint/no-unused-vars
+   16:3   warning  'PnlSummary' is defined but never used           @typescript-eslint/no-unused-vars
+   18:3   warning  'Token' is defined but never used                @typescript-eslint/no-unused-vars
+   20:3   warning  'TransactionOut' is defined but never used       @typescript-eslint/no-unused-vars
+   22:3   warning  'UserOut' is defined but never used              @typescript-eslint/no-unused-vars
+   23:3   warning  'ValidationError' is defined but never used      @typescript-eslint/no-unused-vars
+   26:85  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   35:72  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   45:76  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   55:84  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   65:76  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   75:52  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   83:50  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   91:55  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+   99:59  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  107:59  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  115:50  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  123:92  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  131:94  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  139:95  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  147:94  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  155:48  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  163:85  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  173:68  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  183:49  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  191:59  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  199:58  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+  207:45  error    Unexpected any. Specify a different type         @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\lib\export.ts
+   6:48  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  14:50  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  23:66  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\lib\realtime.ts
+   6:10  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  76:33  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\lib\websocket.ts
+  24:32  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\types\generated\schema.ts
+  183:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  184:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  208:31  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  219:30  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+  220:38  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\types\index.ts
+  31:24  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+✖ 118 problems (98 errors, 20 warnings)
+

@@ -1,0 +1,61 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+- Experiments (use with caution):
+  · optimizePackageImports
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.7s
+  Running TypeScript ...
+  Finished TypeScript in 6.3s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/34) ...
+  Generating static pages using 11 workers (8/34) 
+  Generating static pages using 11 workers (16/34) 
+  Generating static pages using 11 workers (25/34) 
+✓ Generating static pages using 11 workers (34/34) in 883ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /alerts
+├ ƒ /api/alerts/[id]/ack
+├ ƒ /api/alerts/history
+├ ƒ /api/alerts/rules
+├ ƒ /api/auth/token
+├ ƒ /api/db/dimensions
+├ ƒ /api/db/query
+├ ƒ /api/db/tables
+├ ƒ /api/etl/status
+├ ƒ /api/etl/sync
+├ ƒ /api/forecast/cashflow
+├ ƒ /api/forecast/cashflow/meta
+├ ƒ /api/input/upload
+├ ƒ /api/metrics
+├ ƒ /api/metrics/budget-vs-actual
+├ ƒ /api/metrics/kpi/managers
+├ ƒ /api/metrics/pnl-waterfall
+├ ƒ /api/metrics/sales-funnel
+├ ƒ /api/realtime/metrics
+├ ○ /budget-vs-actual
+├ ○ /dashboard
+├ ○ /data-import
+├ ○ /data-input
+├ ○ /db-overview
+├ ƒ /db-overview/[schema]/[table]
+├ ○ /db-overview/transactions
+├ ○ /embedded-reports
+├ ○ /login
+├ ○ /managers
+├ ○ /pnl-waterfall
+├ ○ /sales-funnel
+└ ○ /sql-query
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

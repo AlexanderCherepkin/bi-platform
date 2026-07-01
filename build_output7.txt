@@ -1,0 +1,24 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.7s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/dashboard/pnl-chart.tsx:38:52
+Type error: Argument of type 'number | undefined' is not assignable to parameter of type 'number'.
+  Type 'undefined' is not assignable to type 'number'.
+
+  [90m36 |[0m
+  [90m37 |[0m   [36mconst[0m handleClick = (entry: { year?: number; month?: number }) => {
+[31m[1m>[0m [90m38 |[0m     [36mif[0m (entry.year && onDrill) onDrill(entry.year, entry.month);
+  [90m   |[0m                                                    [31m[1m^[0m
+  [90m39 |[0m   };
+  [90m40 |[0m
+  [90m41 |[0m   [36mreturn[0m (
+Next.js build worker exited with code: 1 and signal: null

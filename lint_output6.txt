@@ -1,0 +1,10 @@
+
+> vercel-app@0.1.0 lint
+> eslint
+
+
+D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app\src\components\ui\alert-bell.tsx
+  47:9  warning  The 'fetchUnreadCount' function makes the dependencies of useEffect Hook (at line 75) change on every render. Move it inside the useEffect callback. Alternatively, wrap the definition of 'fetchUnreadCount' in its own useCallback() Hook  react-hooks/exhaustive-deps
+
+✖ 1 problem (0 errors, 1 warning)
+

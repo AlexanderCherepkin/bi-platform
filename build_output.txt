@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.8s
+  Running TypeScript ...
+Failed to type check.
+
+./src/app/api/auth/token/route.ts:22:40
+Type error: 'error' is of type 'unknown'.
+
+  [90m20 |[0m     [36mreturn[0m [33mNextResponse[0m.json(data, { status: res.status });
+  [90m21 |[0m   } [36mcatch[0m (error: unknown) {
+[31m[1m>[0m [90m22 |[0m     console.error([32m"Auth proxy error:"[0m, error.message);
+  [90m   |[0m                                        [31m[1m^[0m
+  [90m23 |[0m     [36mreturn[0m [33mNextResponse[0m.json(
+  [90m24 |[0m       { detail: [32m"Backend authentication service unavailable"[0m },
+  [90m25 |[0m       { status: [35m503[0m }
+Next.js build worker exited with code: 1 and signal: null

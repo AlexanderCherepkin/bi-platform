@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.2s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/ui/alert-bell.tsx:65:37
+Type error: Property 'payload' does not exist on type '{}'.
+
+  [90m63 |[0m         queueMicrotask(() => {
+  [90m64 |[0m           setCount((c) => c + [35m1[0m);
+[31m[1m>[0m [90m65 |[0m           [36mconst[0m payload = evt.data?.payload [36mas[0m [33mAlertPayload[0m | [36mundefined[0m;
+  [90m   |[0m                                     [31m[1m^[0m
+  [90m66 |[0m           [36mif[0m (payload && [36mtypeof[0m window !== [32m"undefined"[0m) {
+  [90m67 |[0m             window.alert([32m`[0m${payload.severity?.toUpperCase()[32m}: [0m${payload.message[32m}`[0m);
+  [90m68 |[0m           }
+Next.js build worker exited with code: 1 and signal: null

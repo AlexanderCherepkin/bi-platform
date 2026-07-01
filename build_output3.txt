@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.8s
+  Running TypeScript ...
+Failed to type check.
+
+./src/app/budget-vs-actual/page.tsx:211:67
+Type error: 'r' is of type 'unknown'.
+
+  [90m209 |[0m ...[33mble[0m
+  [90m210 |[0m ...
+[31m[1m>[0m [90m211 |[0m ...[32meriod"[0m, label: [32m"Период"[0m, render: (r) => [32m`[0m${r.year[32m}-[0m${[33mString[0m(r.month).padStart([35m2[0m, [32m"0"[0m)[32m}.[0m..
+  [90m    |[0m                                         [31m[1m^[0m
+  [90m212 |[0m ...[32mccount"[0m, label: [32m"Счёт"[0m, render: (r) => [32m`[0m${r.account_code[32m} — [0m${r.account_name[32m}`[0m },
+  [90m213 |[0m ...[32mccount_type"[0m, label: [32m"Тип"[0m },
+  [90m214 |[0m ...[32mudget_amount_rub"[0m, label: [32m"Бюджет"[0m, align: [32m"right"[0m, render: (r) => formatNumber(r.budg...
+Next.js build worker exited with code: 1 and signal: null

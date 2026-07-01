@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 9.7s
+  Running TypeScript ...
+Failed to type check.
+
+./src/app/dashboard/page.tsx:176:76
+Type error: 'r' is of type 'unknown'.
+
+  [90m174 |[0m ...
+  [90m175 |[0m ...
+[31m[1m>[0m [90m176 |[0m ...abel: [32m"Период"[0m, render: (r) => formatMonth(r.year, r.month) },
+  [90m    |[0m                                         [31m[1m^[0m
+  [90m177 |[0m ...label: [32m"Выручка"[0m, align: [32m"right"[0m, render: (r) => formatNumber(r.revenue) },
+  [90m178 |[0m ...el: [32m"COGS"[0m, align: [32m"right"[0m, render: (r) => formatNumber(r.cogs) },
+  [90m179 |[0m ...[32mit"[0m, label: [32m"Вал. прибыль"[0m, align: [32m"right"[0m, render: (r) => formatNumber(r.gross_profit...
+Next.js build worker exited with code: 1 and signal: null

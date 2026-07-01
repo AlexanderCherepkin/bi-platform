@@ -1,0 +1,55 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 8.0s
+  Running TypeScript ...
+  Finished TypeScript in 5.0s ...
+  Collecting page data using 11 workers ...
+  Generating static pages using 11 workers (0/30) ...
+  Generating static pages using 11 workers (7/30) 
+  Generating static pages using 11 workers (14/30) 
+  Generating static pages using 11 workers (22/30) 
+✓ Generating static pages using 11 workers (30/30) in 972ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ○ /alerts
+├ ƒ /api/alerts/[id]/ack
+├ ƒ /api/alerts/history
+├ ƒ /api/alerts/rules
+├ ƒ /api/auth/token
+├ ƒ /api/db/dimensions
+├ ƒ /api/db/query
+├ ƒ /api/db/tables
+├ ƒ /api/forecast/cashflow
+├ ƒ /api/forecast/cashflow/meta
+├ ƒ /api/metrics
+├ ƒ /api/metrics/budget-vs-actual
+├ ƒ /api/metrics/kpi/managers
+├ ƒ /api/metrics/pnl-waterfall
+├ ƒ /api/metrics/sales-funnel
+├ ƒ /api/realtime/metrics
+├ ○ /budget-vs-actual
+├ ○ /dashboard
+├ ○ /data-input
+├ ○ /db-overview
+├ ƒ /db-overview/[schema]/[table]
+├ ○ /db-overview/transactions
+├ ○ /embedded-reports
+├ ○ /login
+├ ○ /managers
+├ ○ /pnl-waterfall
+├ ○ /sales-funnel
+└ ○ /sql-query
+
+
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+

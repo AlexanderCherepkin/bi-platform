@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.7s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/dashboard/waterfall-chart.tsx:67:76
+Type error: Property 'payload' does not exist on type 'TooltipProps<number, string>'.
+
+  [90m65 |[0m ...ue > [35m0[0m ? [35m0[0m : minValue, maxValue]} width={[35m110[0m} tickFormatter={(v) => formatNumber([33mNumber[0m...
+  [90m66 |[0m ...
+[31m[1m>[0m [90m67 |[0m ..._name, props: [33mTooltipProps[0m<number, string>[[32m"payload"[0m]) => {
+  [90m   |[0m                                               [31m[1m^[0m
+  [90m68 |[0m ...ayload [36mas[0m [33mWaterfallDataPoint[0m | [36mundefined[0m;
+  [90m69 |[0m ..., [32m""[0m];
+  [90m70 |[0m ...er(p.value), p.label];
+Next.js build worker exited with code: 1 and signal: null

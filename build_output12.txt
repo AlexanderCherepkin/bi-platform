@@ -1,0 +1,23 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.8s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/ui/table.tsx:77:21
+Type error: Type 'unknown' is not assignable to type 'ReactNode'.
+
+  [90m75 |[0m                     )}
+  [90m76 |[0m                   >
+[31m[1m>[0m [90m77 |[0m                     {col.render ? col.render(row) : (row [36mas[0m [33mRecord[0m<string, unknown>)[col.k...
+  [90m   |[0m                     [31m[1m^[0m
+  [90m78 |[0m                   </td>
+  [90m79 |[0m                 ))}
+  [90m80 |[0m               </tr>
+Next.js build worker exited with code: 1 and signal: null

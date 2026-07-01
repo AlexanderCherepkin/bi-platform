@@ -1,0 +1,25 @@
+
+> vercel-app@0.1.0 build
+> next build
+
+▲ Next.js 16.2.9 (Turbopack)
+- Environments: .env.local
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 7.5s
+  Running TypeScript ...
+Failed to type check.
+
+./src/components/dashboard/cashflow-chart.tsx:151:50
+Type error: Type '(entry: { year?: number; month?: number; isForecast?: boolean; }) => void' is not assignable to type 'BarMouseEvent'.
+  Types of parameters 'entry' and 'data' are incompatible.
+    Type 'BarRectangleItem' has no properties in common with type '{ year?: number | undefined; month?: number | undefined; isForecast?: boolean | undefined; }'.
+
+  [90m149 |[0m             <[33mTooltip[0m formatter={(v) => formatNumber([33mNumber[0m(v ?? [35m0[0m))} />
+  [90m150 |[0m             <[33mLegend[0m />
+[31m[1m>[0m [90m151 |[0m             <[33mBar[0m dataKey=[32m"Приток"[0m fill=[32m"#10b981"[0m onClick={handleClick}>
+  [90m    |[0m                                            [31m[1m^[0m
+  [90m152 |[0m               {chartData.map((d, i) => (
+  [90m153 |[0m                 <[33mCell[0m
+  [90m154 |[0m                   key={[32m`c-in-[0m${i[32m}`[0m}
+Next.js build worker exited with code: 1 and signal: null

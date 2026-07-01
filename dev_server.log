@@ -1,0 +1,19 @@
+
+> vercel-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.9 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.121:3000
+- Environments: .env.local
+✓ Ready in 749ms
+⨯ Another next dev server is already running.
+
+- Local:        http://localho[?25h
+
+- PID:          14120
+- Dir:          D:\My_head_folders\My-desktop\BI_Data_Engineer\bi_platform\vercel-app
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 14120 /F to stop it.
+[?25h
