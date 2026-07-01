@@ -4,6 +4,7 @@ import "./globals.css";
 import { Sidebar } from "@/components/layout/sidebar";
 import { Header } from "@/components/layout/header";
 import { AuthProvider } from "@/components/auth/auth-provider";
+import { SuppressRechartsWarnings } from "@/components/ui/suppress-recharts-warnings";
 
 const inter = Inter({
   variable: "--font-geist-sans",
@@ -34,6 +35,7 @@ export default function RootLayout({
       className={`${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex relative">
+        <SuppressRechartsWarnings />
         <AuthProvider>
           <Sidebar />
           <div className="flex-1 flex flex-col min-w-0">

@@ -11,7 +11,6 @@ interface ChartWrapperProps {
 export function ChartWrapper({
   children,
   className = "",
-  fallbackClassName = "",
 }: ChartWrapperProps) {
   const ref = useRef<HTMLDivElement>(null);
   const [ready, setReady] = useState(false);
@@ -36,14 +35,17 @@ export function ChartWrapper({
     };
   }, []);
 
-  if (!ready) {
-    return (
-      <div
-        ref={ref}
-        className={`${fallbackClassName || className} animate-pulse bg-gray-100 rounded`}
-      />
-    );
-  }
-
-  return <div ref={ref} className={className}>{children}</div>;
+  return (
+    <div
+      ref={ref}
+      className={`relative ${className}`}
+      style={{ minWidth: 0, minHeight: 0 }}
+    >
+      {ready ? (
+        children
+      ) : (
+        <div className="absolute inset-0 animate-pulse bg-gray-100 rounded" />
+      )}
+    </div>
+  );
 }
