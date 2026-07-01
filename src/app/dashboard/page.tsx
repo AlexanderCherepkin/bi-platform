@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState, lazy, Suspense } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState, Suspense } from "react";
+import dynamic from "next/dynamic";
 import { KpiCards } from "@/components/dashboard/kpi-cards";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { RoleGate } from "@/components/auth/role-gate";
@@ -20,8 +21,8 @@ import { LiveIndicator } from "@/components/ui/live-indicator";
 import { EtlStatusWidget } from "@/components/dashboard/etl-status-widget";
 import { exportDashboardPdf } from "@/lib/export";
 
-const PnlChart = lazy(() => import("@/components/dashboard/pnl-chart"));
-const CashflowChart = lazy(() => import("@/components/dashboard/cashflow-chart"));
+const PnlChart = dynamic(() => import("@/components/dashboard/pnl-chart"), { ssr: false });
+const CashflowChart = dynamic(() => import("@/components/dashboard/cashflow-chart"), { ssr: false });
 
 function DashboardSkeleton() {
   return (

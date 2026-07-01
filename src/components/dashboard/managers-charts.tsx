@@ -14,6 +14,7 @@ import {
 } from "recharts";
 import type { ManagerKpiRow } from "@/types";
 import { formatNumber } from "@/lib/utils";
+import { ChartWrapper } from "@/components/ui/chart-wrapper";
 
 interface ManagersChartsProps {
   rows: ManagerKpiRow[];
@@ -35,8 +36,8 @@ export default function ManagersCharts({ rows }: ManagersChartsProps) {
         <div className="px-4 py-3 border-b border-gray-100">
           <h2 className="text-lg font-semibold text-gray-800">Выручка по менеджерам, ₽</h2>
         </div>
-        <div className="p-4 h-64 md:h-80">
-          <ResponsiveContainer width="100%" height="100%">
+        <ChartWrapper className="p-4 h-64 md:h-80">
+          <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
             <BarChart data={chartData}>
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis dataKey="name" />
@@ -47,15 +48,15 @@ export default function ManagersCharts({ rows }: ManagersChartsProps) {
               <Bar dataKey="won_amount" name="Won" fill="#10b981" />
             </BarChart>
           </ResponsiveContainer>
-        </div>
+        </ChartWrapper>
       </div>
 
       <div className="bg-white rounded-lg shadow border border-gray-200">
         <div className="px-4 py-3 border-b border-gray-100">
           <h2 className="text-lg font-semibold text-gray-800">Win-rate и маржа, %</h2>
         </div>
-        <div className="p-4 h-64 md:h-80">
-          <ResponsiveContainer width="100%" height="100%">
+        <ChartWrapper className="p-4 h-64 md:h-80">
+          <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
             <ComposedChart data={chartData}>
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis dataKey="name" />
@@ -66,7 +67,7 @@ export default function ManagersCharts({ rows }: ManagersChartsProps) {
               <Line type="monotone" dataKey="margin_pct" name="Маржа" stroke="#ef4444" strokeWidth={2} />
             </ComposedChart>
           </ResponsiveContainer>
-        </div>
+        </ChartWrapper>
       </div>
     </div>
   );

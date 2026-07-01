@@ -12,6 +12,7 @@ import {
   Cell,
 } from "recharts";
 import { formatNumber } from "@/lib/utils";
+import { ChartWrapper } from "@/components/ui/chart-wrapper";
 
 export interface WaterfallDataPoint {
   label: string;
@@ -56,8 +57,8 @@ export default function WaterfallChart({ data }: { data: { label: string; value:
   const minValue = Math.min(...chartData.map((d) => d.base), 0);
 
   return (
-    <div className="h-72 md:h-96">
-      <ResponsiveContainer width="100%" height="100%">
+    <ChartWrapper className="h-72 md:h-96">
+      <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
         <BarChart data={chartData} margin={{ top: 20, right: 20, bottom: 80, left: 20 }}>
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey="label" angle={-45} textAnchor="end" interval="preserveStartEnd" tick={{ fontSize: 11 }} />
@@ -79,6 +80,6 @@ export default function WaterfallChart({ data }: { data: { label: string; value:
           </Bar>
         </BarChart>
       </ResponsiveContainer>
-    </div>
+    </ChartWrapper>
   );
 }

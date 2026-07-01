@@ -1,5 +1,6 @@
 import { getToken } from "@/lib/auth";
 import { createWebSocketStream } from "@/lib/websocket";
+import { isDemoMode } from "@/lib/demo";
 
 export interface RealtimeEvent {
   event: "connected" | "metrics_update" | "heartbeat" | "alert";
@@ -11,6 +12,10 @@ export function createRealtimeStream(
   onError?: (err: Event) => void
 ): { close: () => void } {
   const token = typeof window !== "undefined" ? getToken() : null;
+
+  if (isDemoMode()) {
+    return createSSEStream(onEvent, onError);
+  }
 
   if (token && typeof window !== "undefined" && "WebSocket" in window) {
     let sseFallback: { close: () => void } | null = null;

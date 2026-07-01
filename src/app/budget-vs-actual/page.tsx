@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, lazy, Suspense } from "react";
+import { useCallback, useEffect, useMemo, useState, Suspense } from "react";
+import dynamic from "next/dynamic";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { RoleGate } from "@/components/auth/role-gate";
 import { useAuth } from "@/components/auth/auth-provider";
@@ -27,7 +28,7 @@ const MONTHS = [
   { value: "12", label: "Декабрь" },
 ];
 
-const BudgetChart = lazy(() => import("@/components/dashboard/budget-chart"));
+const BudgetChart = dynamic(() => import("@/components/dashboard/budget-chart"), { ssr: false });
 
 export default function BudgetVsActualPage() {
   return (

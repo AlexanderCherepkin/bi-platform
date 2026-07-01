@@ -12,6 +12,7 @@ import {
 } from "recharts";
 import type { SalesFunnelRow } from "@/types";
 import { formatNumber } from "@/lib/utils";
+import { ChartWrapper } from "@/components/ui/chart-wrapper";
 
 interface SalesFunnelChartsProps {
   rows: SalesFunnelRow[];
@@ -44,8 +45,8 @@ export default function SalesFunnelCharts({ rows }: SalesFunnelChartsProps) {
         <div className="px-4 py-3 border-b border-gray-100">
           <h2 className="text-lg font-semibold text-gray-800">Сделки по этапам</h2>
         </div>
-        <div className="p-4 h-64 md:h-80">
-          <ResponsiveContainer width="100%" height="100%">
+        <ChartWrapper className="p-4 h-64 md:h-80">
+          <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
             <BarChart data={stageData}>
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis dataKey="stage" />
@@ -55,15 +56,15 @@ export default function SalesFunnelCharts({ rows }: SalesFunnelChartsProps) {
               <Bar dataKey="deals" name="Кол-во сделок" fill="#4f46e5" />
             </BarChart>
           </ResponsiveContainer>
-        </div>
+        </ChartWrapper>
       </div>
 
       <div className="bg-white rounded-lg shadow border border-gray-200">
         <div className="px-4 py-3 border-b border-gray-100">
           <h2 className="text-lg font-semibold text-gray-800">Сумма по этапам, ₽</h2>
         </div>
-        <div className="p-4 h-64 md:h-80">
-          <ResponsiveContainer width="100%" height="100%">
+        <ChartWrapper className="p-4 h-64 md:h-80">
+          <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
             <BarChart data={stageData}>
               <CartesianGrid strokeDasharray="3 3" />
               <XAxis dataKey="stage" />
@@ -75,7 +76,7 @@ export default function SalesFunnelCharts({ rows }: SalesFunnelChartsProps) {
               <Bar dataKey="lost" name="Lost" fill="#ef4444" />
             </BarChart>
           </ResponsiveContainer>
-        </div>
+        </ChartWrapper>
       </div>
     </div>
   );

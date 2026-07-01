@@ -1,6 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState, lazy, Suspense } from "react";
+import { useCallback, useEffect, useMemo, useState, Suspense } from "react";
+import dynamic from "next/dynamic";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { RoleGate } from "@/components/auth/role-gate";
 import { useAuth } from "@/components/auth/auth-provider";
@@ -25,7 +26,7 @@ const MONTHS = [
   { value: "12", label: "Декабрь" },
 ];
 
-const SalesFunnelCharts = lazy(() => import("@/components/dashboard/sales-funnel-charts"));
+const SalesFunnelCharts = dynamic(() => import("@/components/dashboard/sales-funnel-charts"), { ssr: false });
 
 export default function SalesFunnelPage() {
   return (

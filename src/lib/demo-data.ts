@@ -149,13 +149,34 @@ export const demoDbTables = [
 ];
 
 export const demoEtlStatus = {
-  running: false,
-  last_run: "2026-06-30T12:00:00Z",
-  next_run: "2026-07-01T00:00:00Z",
-  jobs: [
-    { name: "amoCRM leads", status: "success", records: 1240 },
-    { name: "1C transactions", status: "success", records: 8560 },
-    { name: "Google Sheets expenses", status: "partial", records: 320 },
+  last_run: {
+    status: "success",
+    started_at: "2026-06-30T11:00:00Z",
+    finished_at: "2026-06-30T12:00:00Z",
+    records_processed: 10120,
+    records_inserted: 9800,
+    records_updated: 320,
+    records_failed: 0,
+    error_message: null,
+    sources: ["1c", "amocrm", "gsheets"],
+    details: {
+      "1c": { status: "success", rows_transformed: 8560 },
+      amocrm: { status: "success", rows_transformed: 1240 },
+      gsheets: { status: "partial", rows_transformed: 320, error: "Некоторые строки пустые" },
+    },
+  },
+  recent_runs: [
+    {
+      run_id: 1,
+      etl_name: "daily",
+      started_at: "2026-06-30T11:00:00Z",
+      finished_at: "2026-06-30T12:00:00Z",
+      status: "success",
+      records_processed: 10120,
+      records_inserted: 9800,
+      records_updated: 320,
+      records_failed: 0,
+    },
   ],
 };
 

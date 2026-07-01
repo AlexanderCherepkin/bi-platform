@@ -13,6 +13,7 @@ import {
 } from "recharts";
 import type { PnlRow } from "@/types";
 import { formatMonth, formatNumber } from "@/lib/utils";
+import { ChartWrapper } from "@/components/ui/chart-wrapper";
 
 export default function PnlChart({
   data,
@@ -40,8 +41,8 @@ export default function PnlChart({
   };
 
   return (
-    <div className="h-64 md:h-80">
-      <ResponsiveContainer width="100%" height="100%">
+    <ChartWrapper className="h-64 md:h-80">
+      <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
         <BarChart data={chartData} barCategoryGap="20%">
           <CartesianGrid strokeDasharray="3 3" />
           <XAxis dataKey="name" />
@@ -70,6 +71,6 @@ export default function PnlChart({
           </Bar>
         </BarChart>
       </ResponsiveContainer>
-    </div>
+    </ChartWrapper>
   );
 }

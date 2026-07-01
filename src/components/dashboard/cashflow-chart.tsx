@@ -18,6 +18,7 @@ import type { CashflowRow } from "@/types";
 import type { ForecastPoint } from "@/types/forecast";
 import { formatMonth, formatNumber } from "@/lib/utils";
 import { Switch } from "@/components/ui/switch";
+import { ChartWrapper } from "@/components/ui/chart-wrapper";
 
 export default function CashflowChart({
   data,
@@ -141,8 +142,8 @@ export default function CashflowChart({
           </span>
         )}
       </div>
-      <div className="h-64 md:h-80">
-        <ResponsiveContainer width="100%" height="100%">
+      <ChartWrapper className="h-64 md:h-80">
+        <ResponsiveContainer width="100%" height="100%" minWidth={0} minHeight={0}>
           <ComposedChart data={chartData} barCategoryGap="20%">
             <CartesianGrid strokeDasharray="3 3" />
             <XAxis dataKey="name" />
@@ -198,7 +199,7 @@ export default function CashflowChart({
             />
           </ComposedChart>
         </ResponsiveContainer>
-      </div>
+      </ChartWrapper>
     </div>
   );
 }
